@@ -1,6 +1,6 @@
 # 📝 MODERN TODO APP
 
-🔗 [Live Demo](https://webdevzone.in)
+🔗 [Live Demo](https://todo-js.webdevzone.in)
 
 A clean and modern **Todo List Web App** built using pure HTML, CSS, and JavaScript.
 Manage your daily tasks with a smooth UI, smart interactions, and responsive design 🚀
